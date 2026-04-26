@@ -1,0 +1,106 @@
+<div style="text-align: center;">
+    <h1 style="margin: 0; padding: 0; border: none; font-size: 32px; font-weight: bold;">Samip Pawar</h1>
+    <p style="margin: 5px 0 15px 0; font-size: 13px;">&#128222; 9702798742 &nbsp;|&nbsp; &#9993; samippawar786@gmail.com &nbsp;|&nbsp; <a href="#" style="color: black; text-decoration: none;">&#128279; LinkedIn</a></p>
+</div>
+
+<h2>Summary</h2>
+<p><strong>Lead Software Engineer</strong> with <strong>6 years of experience</strong>, specializing in building <strong>responsive</strong>, modular web and Desktop applications using <strong>DotNet</strong> and <strong>C#</strong>. driving performance optimization and mentoring junior developers.</p>
+
+<h2>Experience</h2>
+
+<table style="width: 100%; border-collapse: collapse; margin-bottom: 2px;">
+    <tr>
+        <td style="text-align: left;"><strong>Persistent Systems Pvt Ltd</strong></td>
+        <td style="text-align: right;"><strong>May 2023 - Present</strong></td>
+    </tr>
+    <tr>
+        <td style="text-align: left;"><em>Lead Software Engineer</em></td>
+        <td style="text-align: right;"><em>Mumbai</em></td>
+    </tr>
+</table>
+<ul>
+    <li>Managed and maintained web services and the PFS system which was based on <strong>ASP.NET, C#</strong>, conducting daily checks to ensure optimal functionality.</li>
+    <li>Migration of existing application from vb6 to vb.net.</li>
+    <li>Won bravo team award for completing the migration before expected timeline.</li>
+    <li>Worked on bug fixes and enhancement for Lacerte tax application.</li>
+    <li>Bug fixes and enhancement for EasyAcct application.</li>
+</ul>
+
+<table style="width: 100%; border-collapse: collapse; margin-bottom: 2px;">
+    <tr>
+        <td style="text-align: left;"><strong>S M Netserv Technologies Pvt Ltd.</strong></td>
+        <td style="text-align: right;"><strong>Dec 2021 - May 2023</strong></td>
+    </tr>
+    <tr>
+        <td style="text-align: left;"><em>Software Engineer</em></td>
+        <td style="text-align: right;"><em>Bengaluru</em></td>
+    </tr>
+</table>
+<ul>
+    <li>Developed and maintained applications using Microsoft technologies, including <strong>ASP.NET, C#, Angular, TypeScript, CSS, .Net Core</strong>.</li>
+    <li>Restructured codebase resulted in <strong>40% faster loading</strong> of web pages.</li>
+    <li>Designed and implemented reports using <strong>RDLC</strong>, which involved currency conversion and presentation in the French language.</li>
+    <li><strong>Integrated REST API's</strong> and backend services to fetch and display data in the frontend.</li>
+    <li><strong>Optimized application</strong> performance through code refactoring and performance tuning techniques.</li>
+</ul>
+
+<table style="width: 100%; border-collapse: collapse; margin-bottom: 2px;">
+    <tr>
+        <td style="text-align: left;"><strong>BSE Technologies Pvt. Ltd</strong></td>
+        <td style="text-align: right;"><strong>Oct 2020 - Dec 2021</strong></td>
+    </tr>
+    <tr>
+        <td style="text-align: left;"><em>Software Engineer</em></td>
+        <td style="text-align: right;"><em>Mumbai</em></td>
+    </tr>
+</table>
+<ul>
+    <li>Enhanced user experience across multiple devices by implementing <strong>responsive designs</strong>.</li>
+    <li>Designed and developed new functionalities, including implementing enhancements to the existing features using technologies such as <strong>vb.net, C, MySQL, Sockets</strong>.</li>
+    <li>Worked on trading application where added and modified existing functionalities in a trading application.</li>
+    <li>Assisted in troubleshooting and resolving software defects and improvements reported by clients and internal teams.</li>
+</ul>
+
+<table style="width: 100%; border-collapse: collapse; margin-bottom: 2px;">
+    <tr>
+        <td style="text-align: left;"><strong>Hourlybility.Inc</strong></td>
+        <td style="text-align: right;"><strong>Oct 2019 - Oct 2020</strong></td>
+    </tr>
+    <tr>
+        <td style="text-align: left;"><em>Jr Software Engineer</em></td>
+        <td style="text-align: right;"><em>Mumbai</em></td>
+    </tr>
+</table>
+<ul>
+    <li>Designed and implemented an efficient and user-friendly admin panel for a mobile application(<strong>Android/IOS</strong>).</li>
+    <li>Implemented various functionalities such as <strong>user management</strong>, content management, and <strong>data analytics</strong>.</li>
+    <li>Developed <strong>RESTful API's</strong> using <strong>Dapper</strong> as ORM.</li>
+    <li>Developed the admin panel using ASP.NET technologies <strong>ASP.NET MVC, jQuery, AJAX, MySQL</strong>.</li>
+</ul>
+
+<h2>Skills</h2>
+<p>Javascript, Web API, .NET Core, Angular, TypeScript, .NET Core API, C#, Dapper, Swagger, MySql, MVC, Scrum, Git, REST, JIRA, Visual Basic, Vb.Net, Sqlite, Git, GitHub, Cursor, GenAI.</p>
+
+<h2>Education</h2>
+<table style="width: 100%; border-collapse: collapse;">
+    <tr>
+        <td style="text-align: left;"><strong>Dalmia College</strong></td>
+        <td style="text-align: right;">May 2019</td>
+    </tr>
+    <tr>
+        <td style="text-align: left;"><em>Information Technology</em></td>
+        <td style="text-align: right;"></td>
+    </tr>
+</table>
+
+<h2>Certifications</h2>
+<table style="width: 100%; border-collapse: collapse;">
+    <tr>
+        <td style="text-align: left;"><strong>ASP.NET Core and Angular 2</strong></td>
+        <td style="text-align: right;">Dec 2021</td>
+    </tr>
+    <tr>
+        <td style="text-align: left;"><em>Udemy Certificate</em></td>
+        <td style="text-align: right;"></td>
+    </tr>
+</table>

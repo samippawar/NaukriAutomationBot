@@ -1,0 +1,6 @@
+node_modules/
+.env
+application_log.csv
+resumes/
+*.pdf
+.DS_Store
